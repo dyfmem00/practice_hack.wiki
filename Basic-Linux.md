@@ -6,7 +6,7 @@ unix 기반 오픈소스 운영체제
 
 응용프로그램 -> shell -> kernel -> 하드웨어 
 > shell로 명령을 내려 kernel이 명령을 해석해 하드웨어에 보낸다.
-<img width="1440" height="1024" alt="image" src="https://github.com/user-attachments/assets/a8f4936b-a2b6-4626-a6c1-43c230346a30" />
+<img width="720" height="512" alt="image" src="https://github.com/user-attachments/assets/a8f4936b-a2b6-4626-a6c1-43c230346a30" />
 
 ---
 
