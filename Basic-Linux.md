@@ -23,8 +23,15 @@ unix 기반 오픈소스 운영체제
 ```
 **계열에 따라서 배포판의 종류가 많습니다.**
 
-레드헷 계열
-|____ 배포판 
+레드햇 계열  
+|__ Red Hat Enterprise Linux (RHEL)  
+|__ CentOS / Rocky Linux / AlmaLinux  
+|__ Fedora  
+
+데비안 계열  
+|__ Debian  
+|__ Ubuntu  
+|__ Linux Mint   
 ```
 
 > 레드헷 계열
